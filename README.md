@@ -2,7 +2,11 @@
 
 Simulation of a simple cell in the cat primary visual cortex (V1) and its receptive field, built with the [Brian 2](https://briansimulator.org/) neural simulator.
 
-<img src="./Figures/simulation_results.png" height="300" alt="Membrane potential of the simulated V1 neuron for different stimulus orientations">
+**Research** · 2021 · Python · Brian 2 · MIT
+
+![Membrane potential of the simulated V1 neuron for different stimulus orientations](./Figures/simulation_results.png)
+
+*Membrane potential of the simulated neuron for different stimulus orientations.*
 
 ## Overview
 
