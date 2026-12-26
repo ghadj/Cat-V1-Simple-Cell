@@ -5,7 +5,7 @@ title: "Cat V1 Simple Cell"
 abstract: "Simulation of a cat V1 simple cell and its receptive field, modelled as a leaky integrate-and-fire neuron driven by LGN input, built with Brian 2."
 authors:
   - family-names: Hadjiantonis
-    given-names: George
+    given-names: Georgios
 repository-code: "https://github.com/ghadj/Cat-V1-Simple-Cell"
 license: MIT
 date-released: 2021-08-02
@@ -20,7 +20,7 @@ preferred-citation:
   title: "Characterization of Inputs from Filtered Intracellular Recordings"
   authors:
     - family-names: Hadjiantonis
-      given-names: George
+      given-names: Georgios
     - family-names: Bugmann
       given-names: G.
     - family-names: Christodoulou
@@ -35,7 +35,7 @@ references:
     title: "Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex"
     authors:
       - family-names: Hadjiantonis
-        given-names: George
+        given-names: Georgios
     thesis-type: "BSc thesis"
     institution:
       name: "University of Cyprus"

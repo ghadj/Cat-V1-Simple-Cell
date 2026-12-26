@@ -150,7 +150,7 @@ If you use this code, please cite the presentation it contributed to. GitHub's *
 
 ```bibtex
 @misc{hadjiantonis_characterization_2021,
-  author       = {Hadjiantonis, George and Bugmann, G. and Christodoulou, Chris},
+  author       = {Hadjiantonis, Georgios and Bugmann, G. and Christodoulou, Chris},
   title        = {Characterization of Inputs from Filtered Intracellular Recordings},
   howpublished = {Presentation, 14th International Neural Coding Workshop},
   month        = jul,
@@ -162,7 +162,7 @@ The underlying BSc thesis:
 
 ```bibtex
 @thesis{hadjiantonis_operational_2021,
-  author      = {Hadjiantonis, George},
+  author      = {Hadjiantonis, Georgios},
   title       = {Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex},
   type        = {BSc thesis},
   institution = {University of Cyprus},
@@ -181,4 +181,4 @@ The underlying BSc thesis:
 
 ## License
 
-[MIT](LICENSE) © 2021 George Hadjiantonis
+[MIT](LICENSE) © 2021 Georgios Hadjiantonis
