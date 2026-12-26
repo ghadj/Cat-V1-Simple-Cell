@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Cat V1 Simple Cell"
+abstract: "Simulation of a cat V1 simple cell and its receptive field, modelled as a leaky integrate-and-fire neuron driven by LGN input, built with Brian 2."
+authors:
+  - family-names: Hadjiantonis
+    given-names: George
+repository-code: "https://github.com/ghadj/Cat-V1-Simple-Cell"
+license: MIT
+date-released: 2021-08-02
+keywords:
+  - computational neuroscience
+  - visual cortex
+  - simple cell
+  - leaky integrate-and-fire
+  - Brian 2
