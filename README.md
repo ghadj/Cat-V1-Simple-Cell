@@ -138,7 +138,7 @@ Figures/           figures used in this README
 
 ## Context
 
-Developed in 2021 as part of the author's BSc thesis on the presynaptic input and operational mode of cat V1 simple cells.
+Developed in 2021 as part of the author's BSc thesis, *Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex*, supervised by Dr. Chris Christodoulou. The work was presented at Neural Coding 2021.
 
 ## Citation
 
