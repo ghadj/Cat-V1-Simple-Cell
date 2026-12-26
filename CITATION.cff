@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below."
+message: "If you use this code, please cite the presentation below."
 type: software
 title: "Cat V1 Simple Cell"
 abstract: "Simulation of a cat V1 simple cell and its receptive field, modelled as a leaky integrate-and-fire neuron driven by LGN input, built with Brian 2."
@@ -15,3 +15,29 @@ keywords:
   - simple cell
   - leaky integrate-and-fire
   - Brian 2
+preferred-citation:
+  type: conference-paper
+  title: "Characterization of Inputs from Filtered Intracellular Recordings"
+  authors:
+    - family-names: Hadjiantonis
+      given-names: George
+    - family-names: Bugmann
+      given-names: G.
+    - family-names: Christodoulou
+      given-names: Chris
+  conference:
+    name: "14th International Neural Coding Workshop"
+  year: 2021
+  month: 7
+  notes: "Presentation"
+references:
+  - type: thesis
+    title: "Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex"
+    authors:
+      - family-names: Hadjiantonis
+        given-names: George
+    thesis-type: "BSc thesis"
+    institution:
+      name: "University of Cyprus"
+    year: 2021
+    notes: "Supervised by Dr. Chris Christodoulou"

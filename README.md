@@ -146,14 +146,28 @@ This work, together with further work, was presented as:
 
 ## Citation
 
-If you use this code, please cite it as below. GitHub's **Cite this repository** button gives the same entry in APA and BibTeX.
+If you use this code, please cite the presentation it contributed to. GitHub's **Cite this repository** button gives the same entry in APA and BibTeX.
 
 ```bibtex
-@software{hadjiantonis_cat_v1_simple_cell_2021,
-  author = {Hadjiantonis, George},
-  title  = {Cat V1 Simple Cell},
-  year   = {2021},
-  url    = {https://github.com/ghadj/Cat-V1-Simple-Cell}
+@misc{hadjiantonis_characterization_2021,
+  author       = {Hadjiantonis, George and Bugmann, G. and Christodoulou, Chris},
+  title        = {Characterization of Inputs from Filtered Intracellular Recordings},
+  howpublished = {Presentation, 14th International Neural Coding Workshop},
+  month        = jul,
+  year         = {2021}
+}
+```
+
+The underlying BSc thesis:
+
+```bibtex
+@thesis{hadjiantonis_operational_2021,
+  author      = {Hadjiantonis, George},
+  title       = {Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex},
+  type        = {BSc thesis},
+  institution = {University of Cyprus},
+  year        = {2021},
+  note        = {Supervised by Dr. Chris Christodoulou}
 }
 ```
 
