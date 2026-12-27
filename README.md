@@ -142,7 +142,7 @@ Figures/           figures used in this README
 
 ## Context
 
-Developed in 2021 as part of the author's BSc thesis, *Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex*, supervised by Dr. Chris Christodoulou at the University of Cyprus.
+Developed in 2021, continuing the author's BSc thesis, *Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex* (2020), supervised by Dr. Chris Christodoulou at the University of Cyprus.
 
 This work, together with further work, was presented as:
 
