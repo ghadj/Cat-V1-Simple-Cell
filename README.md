@@ -165,12 +165,13 @@ If you use this code, please cite the presentation it contributed to. GitHub's *
 The underlying BSc thesis:
 
 ```bibtex
-@thesis{hadjiantonis_operational_2021,
+@thesis{hadjiantonis_operational_2020,
   author      = {Hadjiantonis, Georgios},
   title       = {Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex},
   type        = {BSc thesis},
   institution = {University of Cyprus},
-  year        = {2021},
+  year        = {2020},
+  month       = dec,
   note        = {Supervised by Dr. Chris Christodoulou}
 }
 ```
